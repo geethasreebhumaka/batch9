@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>google</h2>
+     <h1>Popular Websites</h1>
+        <p>Click on an image to visit the website:</p>
+        
+        <!-- Example 1: Google -->
+        <a href="https://google.com" target="_blank" class="website-link" aria-label="Visit Google">
+            <!-- Replace 'google-logo.png' with your image file path or URL -->
+            <img src="google-logo.png" alt="Google Logo">
+        </a>
+        
+        <!-- Example 2: YouTube -->
+        <a href="https://www.youtube.com" target="_blank" class="website-link" aria-label="Visit YouTube">
+            <!-- Replace 'youtube-logo.png' with your image file path or URL -->
+            <img src="youtube-logo.png" alt="YouTube Logo">
+        </a>
+</body>
+</html>
